@@ -1,0 +1,13 @@
+# 构建仓库级别代码知识图谱
+1. 安装Neo4j并在config文件配置
+2. 安装相关python依赖库
+- clang
+- javalang
+- transformers
+- torch
+- neo4j
+- unidiff
+- chardet
+- github
+3. 在construct_graph.py中指定对应需要分析的仓库和对应输出目录
+4. 运行construct_graph.py文件

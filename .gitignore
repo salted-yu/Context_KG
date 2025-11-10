@@ -1,0 +1,7 @@
+output
+venv
+repos
+*/__pycache__/
+.DS_Store
+*.log
+pipeline/backup
